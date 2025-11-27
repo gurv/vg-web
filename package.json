@@ -21,7 +21,7 @@
     "@agm/core": "3.0.0-beta.0",
     "@angular/animations": "11.0.2",
     "@angular/cdk": "11.0.0",
-    "@angular/common": "11.0.2",
+    "@angular/common": "19.2.16",
     "@angular/compiler": "11.0.2",
     "@angular/core": "^11.0.2",
     "@angular/flex-layout": "11.0.0-beta.33",
